@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="bufheckpo/bufheckpo.vcxproj" Id="0a6b4592-f4f7-4a4d-8311-c4fc9be7b730" />
+</Solution>
